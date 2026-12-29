@@ -1,0 +1,15 @@
+{
+ "odd term by status": {
+  "CHGOFF": 0.9,
+  "EXEMPT": 0.186,
+  "P I F": 0.153
+ },
+ "charged off if odd": 0.497,
+ "charged off if not": 0.02,
+ "collateral flag Y": {
+  "CHGOFF": 0.328,
+  "EXEMPT": 0.823,
+  "P I F": 0.557
+ },
+ "loans": 963211
+}

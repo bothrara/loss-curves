@@ -1,0 +1,258 @@
+{
+ "average": {
+  "settings": {
+   "window": 2
+  },
+  "tuning years": {
+   "group error": 0.6078,
+   "portfolio error": 0.5705,
+   "bias": -0.0664,
+   "forecasts": 64
+  },
+  "test years": {
+   "group error": 0.274,
+   "portfolio error": 0.153,
+   "bias": 0.0965,
+   "forecasts": 88
+  },
+  "by date": {
+   "2013": {
+    "group error": 0.1242,
+    "portfolio error": 0.0467,
+    "bias": 0.0467,
+    "forecasts": 8
+   },
+   "2014": {
+    "group error": 0.3611,
+    "portfolio error": 0.3519,
+    "bias": 0.3519,
+    "forecasts": 8
+   },
+   "2015": {
+    "group error": 0.6416,
+    "portfolio error": 0.6163,
+    "bias": 0.6163,
+    "forecasts": 8
+   },
+   "2016": {
+    "group error": 0.3969,
+    "portfolio error": 0.2825,
+    "bias": 0.2825,
+    "forecasts": 8
+   },
+   "2017": {
+    "group error": 0.1306,
+    "portfolio error": 0.0281,
+    "bias": -0.0281,
+    "forecasts": 8
+   },
+   "2018": {
+    "group error": 0.0776,
+    "portfolio error": 0.007,
+    "bias": -0.007,
+    "forecasts": 8
+   },
+   "2019": {
+    "group error": 0.1967,
+    "portfolio error": 0.1967,
+    "bias": 0.1967,
+    "forecasts": 8
+   },
+   "2020": {
+    "group error": 0.1575,
+    "portfolio error": 0.132,
+    "bias": -0.132,
+    "forecasts": 8
+   },
+   "2021": {
+    "group error": 0.3161,
+    "portfolio error": 0.1101,
+    "bias": -0.1101,
+    "forecasts": 8
+   },
+   "2022": {
+    "group error": 0.3185,
+    "portfolio error": 0.0543,
+    "bias": 0.0543,
+    "forecasts": 8
+   },
+   "2023": {
+    "group error": 0.389,
+    "portfolio error": 0.0101,
+    "bias": 0.0101,
+    "forecasts": 8
+   }
+  }
+ },
+ "chain ladder": {
+  "settings": {
+   "window": 10
+  },
+  "tuning years": {
+   "group error": 0.3396,
+   "portfolio error": 0.3338,
+   "bias": -0.1914,
+   "forecasts": 64
+  },
+  "test years": {
+   "group error": 0.4442,
+   "portfolio error": 0.3483,
+   "bias": 0.0883,
+   "forecasts": 88
+  },
+  "by date": {
+   "2013": {
+    "group error": 0.5861,
+    "portfolio error": 0.3789,
+    "bias": -0.3789,
+    "forecasts": 8
+   },
+   "2014": {
+    "group error": 0.5721,
+    "portfolio error": 0.0944,
+    "bias": -0.0944,
+    "forecasts": 8
+   },
+   "2015": {
+    "group error": 0.549,
+    "portfolio error": 0.4997,
+    "bias": 0.4997,
+    "forecasts": 8
+   },
+   "2016": {
+    "group error": 0.7115,
+    "portfolio error": 0.6294,
+    "bias": 0.6294,
+    "forecasts": 8
+   },
+   "2017": {
+    "group error": 0.5425,
+    "portfolio error": 0.4969,
+    "bias": 0.4969,
+    "forecasts": 8
+   },
+   "2018": {
+    "group error": 0.4803,
+    "portfolio error": 0.4795,
+    "bias": 0.4795,
+    "forecasts": 8
+   },
+   "2019": {
+    "group error": 0.488,
+    "portfolio error": 0.488,
+    "bias": 0.488,
+    "forecasts": 8
+   },
+   "2020": {
+    "group error": 0.2218,
+    "portfolio error": 0.0069,
+    "bias": -0.0069,
+    "forecasts": 8
+   },
+   "2021": {
+    "group error": 0.2519,
+    "portfolio error": 0.2519,
+    "bias": -0.2519,
+    "forecasts": 8
+   },
+   "2022": {
+    "group error": 0.3289,
+    "portfolio error": 0.3289,
+    "bias": -0.3289,
+    "forecasts": 8
+   },
+   "2023": {
+    "group error": 0.3168,
+    "portfolio error": 0.3017,
+    "bias": -0.3017,
+    "forecasts": 8
+   }
+  }
+ },
+ "blend": {
+  "settings": {
+   "window": 10,
+   "trust": 0.002
+  },
+  "tuning years": {
+   "group error": 0.4189,
+   "portfolio error": 0.4069,
+   "bias": -0.1916,
+   "forecasts": 64
+  },
+  "test years": {
+   "group error": 0.4564,
+   "portfolio error": 0.2941,
+   "bias": 0.2365,
+   "forecasts": 88
+  },
+  "by date": {
+   "2013": {
+    "group error": 0.7562,
+    "portfolio error": 0.0974,
+    "bias": 0.0974,
+    "forecasts": 8
+   },
+   "2014": {
+    "group error": 0.8327,
+    "portfolio error": 0.3763,
+    "bias": 0.3763,
+    "forecasts": 8
+   },
+   "2015": {
+    "group error": 0.7456,
+    "portfolio error": 0.743,
+    "bias": 0.743,
+    "forecasts": 8
+   },
+   "2016": {
+    "group error": 0.7342,
+    "portfolio error": 0.7167,
+    "bias": 0.7167,
+    "forecasts": 8
+   },
+   "2017": {
+    "group error": 0.499,
+    "portfolio error": 0.4023,
+    "bias": 0.4023,
+    "forecasts": 8
+   },
+   "2018": {
+    "group error": 0.431,
+    "portfolio error": 0.4051,
+    "bias": 0.4051,
+    "forecasts": 8
+   },
+   "2019": {
+    "group error": 0.4083,
+    "portfolio error": 0.4083,
+    "bias": 0.4083,
+    "forecasts": 8
+   },
+   "2020": {
+    "group error": 0.1995,
+    "portfolio error": 0.0508,
+    "bias": 0.0508,
+    "forecasts": 8
+   },
+   "2021": {
+    "group error": 0.2682,
+    "portfolio error": 0.1078,
+    "bias": -0.1078,
+    "forecasts": 8
+   },
+   "2022": {
+    "group error": 0.2397,
+    "portfolio error": 0.0523,
+    "bias": -0.0523,
+    "forecasts": 8
+   },
+   "2023": {
+    "group error": 0.1575,
+    "portfolio error": 0.1259,
+    "bias": -0.1259,
+    "forecasts": 8
+   }
+  }
+ }
+}
